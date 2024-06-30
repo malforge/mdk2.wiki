@@ -1,6 +1,6 @@
 ## Table Of Contents:  
 [Getting Started using Visual Studio](#getting-started-using-visual-studio)  
-Getting Started using VSCode<!--[Getting Started using VSCode](#getting-started-using-vscode)-->  
+[Getting Started using VSCode](#getting-started-using-vscode)  
 Getting Started using Jetbrains Rider<!--[Getting Started using Jetbrains Rider](#getting-started-using-jetbrains-rider)-->  
 Getting Started (Manual execution)<!--[Getting Started (Manual execution)](#getting-started-manual-execution)-->  
 
@@ -46,7 +46,15 @@ Getting Started (Manual execution)<!--[Getting Started (Manual execution)](#gett
    * Type `dotnet new mdk2pbscript -n MyFirstScript -o MyFirstScript  
    ![image](https://github.com/malforge/mdk2/assets/4653628/88843e20-8951-4a0f-bb7c-62967c4da5dd)
 
-4. _TODO: How to open the project in VSCode_
+4. Open the project in VSCode
+   * Open VSCode
+   * Close any welcome dialogs or other stuff VSCode might throw at you  
+   ![image](https://github.com/malforge/mdk2/assets/4653628/842d4602-9393-4f78-a5bf-43eb451a414a)  
+   * Drag your new script folder into VSCode  
+     VSCode may show you a dialog (you may have to actually select one of the code files, like `Program.cs`, before it does).    
+     ![image](https://github.com/malforge/mdk2/assets/4653628/ac174c05-316b-4847-9c56-463fb74a151a)  
+     You want this extension, install it and make sure it's active (it _should_ activate automatically when installed).
+   * When you get back to the Explorer now, your project should be loaded and ready for you.
 
 ## Getting Started using Jetbrains Rider
    _... pending_
