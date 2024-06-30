@@ -25,7 +25,28 @@ Getting Started (Manual execution)<!--[Getting Started (Manual execution)](#gett
    PS: The URL you see in the image (https://github.com/malware-dev/MDK-SE) has been superceded by https://github.com/malforge/mdk2.
 
 ## Getting Started using VSCode
-   _... pending_
+
+1. Make sure you have installed DotNet 8.
+   * Make sure to close VSCode before this step.
+   * Open a Terminal window by pressing the Windows/Start button and typing `Terminal` (or `Command Prompt` if you prefer) 
+   ![Start menu showing Terminal and Command Prompt highlighted](https://github.com/malforge/mdk2/assets/4653628/f6d70f83-3869-4aa6-9cf1-fbe8d68510f1)
+   * Type `dotnet --version` and press `enter`.  
+   ![image](https://github.com/malforge/mdk2/assets/4653628/e5b5e1a6-ef7f-4a5d-8cba-ee7e062c8dc0)  
+   If your version is _less_ than 8.0.0, you need to go to <https://dotnet.microsoft.com/en-us/download>. Any version > 8 should do.
+
+2. Install the DotNet New template package.
+   * Make sure to close Visual Studio before this step.
+   * Open a Terminal window by pressing the Windows/Start button and typing `Terminal` (or `Command Prompt` if you prefer) 
+   ![Start menu showing Terminal and Command Prompt highlighted](https://github.com/malforge/mdk2/assets/4653628/f6d70f83-3869-4aa6-9cf1-fbe8d68510f1)
+   * Type `dotnet new install Mal.Mdk2.ScriptTemplates` and press `enter` 
+   ![image](https://github.com/malforge/mdk2/assets/4653628/09ad40eb-3dc8-45ac-af50-f4157e89cb83)
+
+3. Create your first script project
+   * Open another Terminal window (or continue using the one you opened earlier)
+   * Type `dotnet new mdk2pbscript -n MyFirstScript -o MyFirstScript  
+   ![image](https://github.com/malforge/mdk2/assets/4653628/88843e20-8951-4a0f-bb7c-62967c4da5dd)
+
+4. _TODO: How to open the project in VSCode_
 
 ## Getting Started using Jetbrains Rider
    _... pending_
