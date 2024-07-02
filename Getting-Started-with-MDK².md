@@ -6,7 +6,7 @@ Getting Started (Manual execution)<!--[Getting Started (Manual execution)](#gett
 
 ## Getting Started using Visual Studio
 
-1. Make sure your Visual Studio is at least `17.10`.
+1. Make sure your Visual Studio is at least version `17.10`.
    * Open Visual Studio.
    * Open the `Help` menu and select `About Microsoft Visual Studio`.  
    ![Visual Studio help menu highlighting the About item](https://github.com/malforge/mdk2/assets/4653628/c69eab80-09d6-4d4c-b168-eb7380efa7aa)  
