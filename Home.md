@@ -1,5 +1,3 @@
-# Getting Started with MDK²
-
 ## Table Of Contents:  
 [Getting Started using Visual Studio](#getting-started-using-visual-studio)  
 [Getting Started using VSCode](#getting-started-using-vscode)  
