@@ -85,6 +85,8 @@ Now you should have two templates added, Programmable Block Script (MDK2) and Pr
 Now you should have two templates added, Programmable Block Script (MDK2) and Programmable Block Mixin (MDK2)   
 ![templates](https://github.com/user-attachments/assets/5c708cd6-12fc-4850-b8e5-2f52469b392b)  
 
+_A big thank you to [@Drew-Chase](https://github.com/Drew-Chase) who wrote up the tutorial for Rider for me._
+
 ## Getting Started (Manual execution)
    _... installation currently unavailable_
 
