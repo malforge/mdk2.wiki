@@ -1,7 +1,7 @@
 ## Table Of Contents:  
 [Getting Started using Visual Studio](#getting-started-using-visual-studio)  
 [Getting Started using VSCode](#getting-started-using-vscode)  
-Getting Started using Jetbrains Rider<!--[Getting Started using Jetbrains Rider](#getting-started-using-jetbrains-rider)-->  
+[Getting Started using Jetbrains Rider](#getting-started-using-jetbrains-rider)  
 Getting Started (Manual execution)<!--[Getting Started (Manual execution)](#getting-started-manual-execution)-->  
 
 ## Getting Started using Visual Studio
