@@ -1,5 +1,3 @@
-# Getting Started using VSCode
-
 1. Make sure you have installed DotNet 8.
    * Make sure to close VSCode before this step.
    * Open a Terminal window by pressing the Windows/Start button and typing `Terminal` (or `Command Prompt` if you prefer)  
