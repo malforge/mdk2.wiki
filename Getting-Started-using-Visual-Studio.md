@@ -1,5 +1,3 @@
-# Getting Started using Visual Studio
-
 1. Make sure your Visual Studio is at least version `17.10`.
    * Open Visual Studio.
    * Open the `Help` menu and select `About Microsoft Visual Studio`.  
