@@ -1,4 +1,4 @@
-## Getting Started using VSCode
+# Getting Started using VSCode
 
 1. Make sure you have installed DotNet 8.
    * Make sure to close VSCode before this step.
