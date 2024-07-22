@@ -1,6 +1,6 @@
 ## Table Of Contents:  
 [Getting Started using Visual Studio](#getting-started-using-visual-studio)  
-[Getting Started using VSCode](#getting-started-using-vscode)  
+[Getting Started using VSCode](https://github.com/malforge/mdk2/wiki/Getting-Started-using-VSCode)  
 [Getting Started using Jetbrains Rider](#getting-started-using-jetbrains-rider)  
 Getting Started (Manual execution)<!--[Getting Started (Manual execution)](#getting-started-manual-execution)-->  
 
