@@ -1,5 +1,3 @@
-## MDK Project Configuration Guide
-
 The MDK project configuration is managed through two `.ini` files, which handle various settings related to script generation, debugging, and output. These files enable flexibility by distinguishing between project-specific configurations and machine-specific overrides.
 
 ### File Overview
