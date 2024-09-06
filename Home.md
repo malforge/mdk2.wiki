@@ -5,3 +5,6 @@
 
 [MDK² Project Configuration Guide](https://github.com/malforge/mdk2/wiki/MDK%C2%B2-Project-Configuration-Guide)
 
+PSA: Make sure you select the _Script_ project and not the _Mixin_ project when starting your new script.
+
+
