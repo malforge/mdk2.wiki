@@ -2,9 +2,11 @@
 [Getting Started using Visual Studio](https://github.com/malforge/mdk2/wiki/Getting-Started-using-Visual-Studio)  
 [Getting Started using VSCode](https://github.com/malforge/mdk2/wiki/Getting-Started-using-VSCode)  
 [Getting Started using Jetbrains Rider](https://github.com/malforge/mdk2/wiki/Getting-Started-using-Jetbrains-Rider)  
+_PSA: Make sure you select the_ **Script project** _and not the_ **Mixin project** _when starting your new script._
 
 [MDK² Project Configuration Guide](https://github.com/malforge/mdk2/wiki/MDK%C2%B2-Project-Configuration-Guide)
+[Mixin Projects](https://github.com/malforge/mdk2/wiki/Mixin-Projects)
 
-PSA: Make sure you select the _Script_ project and not the _Mixin_ project when starting your new script.
+
 
 
