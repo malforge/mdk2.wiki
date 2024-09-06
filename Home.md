@@ -4,7 +4,7 @@
 [Getting Started using Jetbrains Rider](https://github.com/malforge/mdk2/wiki/Getting-Started-using-Jetbrains-Rider)  
 _PSA: Make sure you select the_ **Script project** _and not the_ **Mixin project** _when starting your new script._
 
-[MDK² Project Configuration Guide](https://github.com/malforge/mdk2/wiki/MDK%C2%B2-Project-Configuration-Guide)
+[MDK² Project Configuration Guide](https://github.com/malforge/mdk2/wiki/MDK%C2%B2-Project-Configuration-Guide)  
 [Mixin Projects](https://github.com/malforge/mdk2/wiki/Mixin-Projects)
 
 
