@@ -49,6 +49,8 @@
 2. Open Visual Studio again. Press "Create a new project". 
    When you search for MDK now, you will find these two projects.
 
-   ![image](https://github.com/malforge/mdk2/assets/4653628/53268e3c-2d50-4df7-88de-6e6341c66992)
+   ![image](https://github.com/user-attachments/assets/3fe49151-0b47-4606-8df3-7d7add38018e)
 
    PS: The URL you see in the image (https://github.com/malware-dev/MDK-SE) has been superceded by https://github.com/malforge/mdk2.
+
+   Make sure you select the **script** template and not the **mixin** template when starting your first project.
