@@ -10,7 +10,7 @@ _PSA: Make sure you select the_ **Script project** _and not the_ **Mixin project
 
 [Updating the MDK2 templates](https://github.com/malforge/mdk2/wiki/Updating-the-MDK2-templates)  
 [Updating the MDK2 Nuget packages using Visual Studio](https://github.com/malforge/mdk2/wiki/Updating-the-MDK2-Nuget-packages-using-Visual-Studio)  
-[Updating the MDK2 Nuget packages using VSCode or command line](https://github.com/malforge/mdk2/wiki/Updating-the-MDK2-Nuget-packages-using-VSCode-or command-line)  
+[Updating the MDK2 Nuget packages using VSCode or command line](https://github.com/malforge/mdk2/wiki/Updating-the-MDK2-Nuget-packages-using-VSCode-or-command-line)  
 [Updating the MDK2 Nuget packages using Jetbrains Rider](https://github.com/malforge/mdk2/wiki/Updating-the-MDK2-Nuget-packages-using-Jetbrains-Rider)  
 
 
