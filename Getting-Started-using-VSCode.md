@@ -33,6 +33,8 @@
    If it doesn't, you can add it by typing in `dotnet nuget add source --name "NuGet.org" --source "https://api.nuget.org/v3/index.json"`.
    After this, you can try adding the template package again.
 
+   * _Note 2:_ Some people were not able to run the install command before restarting their computer after installing DotNet 8 or Visual Studio.
+
 3. Create your first script project
    * Open another Terminal window (or continue using the one you opened earlier)
    * Type `dotnet new mdk2pbscript -n MyFirstScript -o MyFirstScript  
