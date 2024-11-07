@@ -45,6 +45,8 @@
 
    If it doesn't, you can add it by typing in `dotnet nuget add source https://api.nuget.org/v3/index.json -n nuget.org`.
    After this, you can try adding the template package again.
+
+   Note: Some people have not been able to run the install command before restarting their computer after installing DotNet 8 or Visual Studio.
  
 2. Open Visual Studio again. Press "Create a new project". 
    When you search for MDK now, you will find these two projects.
