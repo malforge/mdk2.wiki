@@ -13,5 +13,5 @@ _PSA: Make sure you select the_ **Script project** _and not the_ **Mixin project
 [Updating the MDK2 Nuget packages using VSCode or command line](https://github.com/malforge/mdk2/wiki/Updating-the-MDK2-Nuget-packages-using-VSCode-or-command-line)  
 [Updating the MDK2 Nuget packages using Jetbrains Rider](https://github.com/malforge/mdk2/wiki/Updating-the-MDK2-Nuget-packages-using-Jetbrains-Rider)  
 
-
+[Running MDK on Linux (functional, but unsupported)](https://github.com/malforge/mdk2/wiki/Running-MDK-on-Linux-(functional,-but-unsupported))
 
