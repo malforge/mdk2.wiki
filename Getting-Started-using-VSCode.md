@@ -37,7 +37,7 @@
 
 3. Create your first script project
    * Open another Terminal window (or continue using the one you opened earlier)
-   * Type `dotnet new mdk2pbscript -n MyFirstScript -o MyFirstScript  
+   * Type `dotnet new mdk2pbscript -n MyFirstScript -o MyFirstScript`  
    ![image](https://github.com/malforge/mdk2/assets/4653628/88843e20-8951-4a0f-bb7c-62967c4da5dd)
 
 4. Open the project in VSCode
