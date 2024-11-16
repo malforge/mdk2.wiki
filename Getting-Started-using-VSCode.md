@@ -4,11 +4,11 @@
 
    ![Start menu showing Terminal and Command Prompt highlighted](https://github.com/malforge/mdk2/assets/4653628/f6d70f83-3869-4aa6-9cf1-fbe8d68510f1)
 
-   * Type `dotnet --version` and press `enter`.
+   * Type `dotnet --list-sdks` and press `enter`.
 
    ![image](https://github.com/malforge/mdk2/assets/4653628/e5b5e1a6-ef7f-4a5d-8cba-ee7e062c8dc0)
 
-   If your version is _less_ than 8.0.0, you need to go to <https://dotnet.microsoft.com/en-us/download>. Any version at least 8 should do.
+   If you do not have any .NET 8 versions, you need to go to <https://dotnet.microsoft.com/en-us/download>.
 
 2. Install the DotNet New template package.
    * Make sure to close Visual Studio before this step.
