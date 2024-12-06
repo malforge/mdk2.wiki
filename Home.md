@@ -1,17 +1,28 @@
-## Table Of Contents:  
-[Getting Started using Visual Studio](https://github.com/malforge/mdk2/wiki/Getting-Started-using-Visual-Studio)  
-[Getting Started using VSCode](https://github.com/malforge/mdk2/wiki/Getting-Started-using-VSCode)  
-[Getting Started using Jetbrains Rider](https://github.com/malforge/mdk2/wiki/Getting-Started-using-Jetbrains-Rider)  
-_PSA: Make sure you select the_ **Script project** _and not the_ **Mixin project** _when starting your new script._
+## 1. Getting Started
+* [Using Visual Studio](https://github.com/malforge/mdk2/wiki/Getting-Started-using-Visual-Studio)  
+* [Using VSCode](https://github.com/malforge/mdk2/wiki/Getting-Started-using-VSCode)  
+* [Using Jetbrains Rider](https://github.com/malforge/mdk2/wiki/Getting-Started-using-Jetbrains-Rider)  
 
-[Migrating from MDK](https://github.com/malforge/mdk2/wiki/Migrating-from-MDK)  
-[MDK² Project Configuration Guide](https://github.com/malforge/mdk2/wiki/MDK%C2%B2-Project-Configuration-Guide)  
-[Mixin Projects](https://github.com/malforge/mdk2/wiki/Mixin-Projects)
+> [!NOTE]
+> Make sure you select the Script project and not the Mixin project when starting your new script.
 
-[Updating the MDK2 templates](https://github.com/malforge/mdk2/wiki/Updating-the-MDK2-templates)  
-[Updating the MDK2 Nuget packages using Visual Studio](https://github.com/malforge/mdk2/wiki/Updating-the-MDK2-Nuget-packages-using-Visual-Studio)  
-[Updating the MDK2 Nuget packages using VSCode or command line](https://github.com/malforge/mdk2/wiki/Updating-the-MDK2-Nuget-packages-using-VSCode-or-command-line)  
-[Updating the MDK2 Nuget packages using Jetbrains Rider](https://github.com/malforge/mdk2/wiki/Updating-the-MDK2-Nuget-packages-using-Jetbrains-Rider)  
+> [!NOTE]
+> Unfortunately, given the large change in how MDK works, I cannot recommend trying to update a project from MDK to MDK².
+> I strongly recommend to create a new MDK² project and copying your code files (and thumbnail) over from the old project to prevent issues from occurring.
 
-[Running MDK on Linux (functional, but unsupported)](https://github.com/malforge/mdk2/wiki/Running-MDK-on-Linux-(functional,-but-unsupported))
+
+## 2. Configuration
+* [MDK² Project Configuration Guide](https://github.com/malforge/mdk2/wiki/MDK%C2%B2-Project-Configuration-Guide)  
+* [Mixin Projects](https://github.com/malforge/mdk2/wiki/Mixin-Projects)
+
+
+## 3. Updates
+* [Updating the MDK² templates](https://github.com/malforge/mdk2/wiki/Updating-the-MDK2-templates)  
+* Updating NuGet packages
+  * [Using Visual Studio](https://github.com/malforge/mdk2/wiki/Updating-the-MDK2-Nuget-packages-using-Visual-Studio)  
+  * [Using VSCode or command line](https://github.com/malforge/mdk2/wiki/Updating-the-MDK2-Nuget-packages-using-VSCode-or-command-line)  
+  * [Using Jetbrains Rider](https://github.com/malforge/mdk2/wiki/Updating-the-MDK2-Nuget-packages-using-Jetbrains-Rider)  
+
+## 4. Platform Support
+* [Running MDK² on Linux (functional, but unsupported)](https://github.com/malforge/mdk2/wiki/Running-MDK-on-Linux-(functional,-but-unsupported))
 
