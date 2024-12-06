@@ -38,12 +38,12 @@ The following settings are typically defined in the `.mdk.local.ini` file to app
 
 #### `output=auto|[specific path]`
 - **Description:** Specifies where the generated script output should be saved.
-    - **auto:** Automatically determines the best location for the output.
+    - **auto:** Automatically determines the best location for the output. This will usually be resolved to where Space Engineers itself places local scripts, which is usually in the folder[^whatisappdata] `%AppData%\SpaceEngineers\IngameScripts\local`
     - **[specific path]:** A custom path where the script will be saved locally.
 
 #### `binarypath=auto|[specific path]`
 - **Description:** Allows overriding the default binary path used during the build process.
-    - **auto:** Automatically selects the appropriate binary path.
+    - **auto:** Automatically selects the appropriate binary path. This would usually be resolved to the `Bin64` subfolder of your Space Engineer's installation folder.
     - **[specific path]:** A custom binary path can be provided for local use cases.
 
 ---
@@ -51,3 +51,6 @@ The following settings are typically defined in the `.mdk.local.ini` file to app
 ### How the Files Work Together
 
 Both `.mdk.ini` and `.mdk.local.ini` can contain the same settings, but typically, project-wide configurations go into the `.mdk.ini` file, while machine-specific settings that should not be shared go into `.mdk.local.ini`. Settings in the `.mdk.local.ini` file will always override those in the `.mdk.ini` if both are defined.
+
+
+[^whatisappdata]: `%AppData%` is a Windows macro that will resolve to a special folder on your computer. If you wish to find it, open a Windows Explorer and type it into the address bar and press `enter`.
