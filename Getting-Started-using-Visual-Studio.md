@@ -55,4 +55,5 @@
 
    PS: The URL you see in the image (https://github.com/malware-dev/MDK-SE) has been superceded by https://github.com/malforge/mdk2.
 
-   Make sure you select the **script** template and not the **mixin** template when starting your first project.
+> [!NOTE]
+> Make sure you select the Script project and not the Mixin project when starting your new script.
