@@ -63,5 +63,7 @@ Now you should have two templates added, Programmable Block Script (MDK2) and Pr
 
 ![templates](https://github.com/user-attachments/assets/5c708cd6-12fc-4850-b8e5-2f52469b392b)
 
+> [!NOTE]
+> Make sure you select the Script project and not the Mixin project when starting your new script.
 
 _A big thank you to [@Drew-Chase](https://github.com/Drew-Chase) who wrote up the tutorial for Rider for me._
