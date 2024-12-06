@@ -15,6 +15,7 @@
 * [MDK² Project Configuration Guide](../MDK%C2%B2-Project-Configuration-Guide)  
 * [Mixin Projects](../Mixin-Projects)
 * [Controlling File Order](../Controlling-File-Order-in-MDK%C2%B2-Projects)
+* [Preserving types when using the minifier](../Using-the-Minifier-and-Preserve-Regions-in-MDK%C2%B2)
 
 
 ## 3. Updates
