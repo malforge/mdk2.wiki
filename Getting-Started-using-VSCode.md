@@ -20,20 +20,22 @@
 
    ![image](https://github.com/malforge/mdk2/assets/4653628/09ad40eb-3dc8-45ac-af50-f4157e89cb83)
 
-   * _Note:_ Some people get this message:
+> [!NOTE]
+> Some people get this message:  
+>  
+> ![image](https://github.com/user-attachments/assets/0e3a164c-1740-4ae7-a01e-b173e7f2bb14)  
+>  
+> This usually means that for whatever reason, the nuget primary package source has not been added to your nuget package manager. You can
+> double check this by typing `dotnet nuget list source`. If everything is as it should, it should at least list an entry with the official
+> nuget source:  
+>  
+> ![image](https://github.com/user-attachments/assets/e8df7247-f76d-4222-8af9-634896aa810f)  
+>  
+> If it doesn't, you can add it by typing in `dotnet nuget add source --name "NuGet.org" --source "https://api.nuget.org/v3/index.json"`.
+> After this, you can try adding the template package again.  
 
-   ![image](https://github.com/user-attachments/assets/0e3a164c-1740-4ae7-a01e-b173e7f2bb14)
-
-   This usually means that for whatever reason, the nuget primary package source has not been added to your nuget package manager. You can
-   double check this by typing `dotnet nuget list source`. If everything is as it should, it should at least list an entry with the official
-   nuget source:
-   
-   ![image](https://github.com/user-attachments/assets/e8df7247-f76d-4222-8af9-634896aa810f)
-
-   If it doesn't, you can add it by typing in `dotnet nuget add source --name "NuGet.org" --source "https://api.nuget.org/v3/index.json"`.
-   After this, you can try adding the template package again.
-
-   * _Note 2:_ Some people were not able to run the install command before restarting their computer after installing DotNet 8 or Visual Studio.
+> [!NOTE]
+> Some people were not able to run the install command before restarting their computer after installing DotNet 8 or Visual Studio.
 
 3. Create your first script project
    * Open another Terminal window (or continue using the one you opened earlier)
