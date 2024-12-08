@@ -26,7 +26,7 @@
    ![image](https://github.com/user-attachments/assets/029698b1-453a-4ca7-9fb3-6ddf69cecadb)
 
 3. Make sure you have installed DotNet 8.
-   * Make sure to close VSCode before this step.
+   * Make sure to close Visual Studio before this step.
    * Open a Terminal window by pressing the Windows/Start button and typing `Terminal` (or `Command Prompt` if you prefer)
 
    ![Start menu showing Terminal and Command Prompt highlighted](https://github.com/malforge/mdk2/assets/4653628/f6d70f83-3869-4aa6-9cf1-fbe8d68510f1)
