@@ -25,6 +25,18 @@
 
    ![image](https://github.com/user-attachments/assets/029698b1-453a-4ca7-9fb3-6ddf69cecadb)
 
+3. Make sure you have installed DotNet 8.
+   * Make sure to close VSCode before this step.
+   * Open a Terminal window by pressing the Windows/Start button and typing `Terminal` (or `Command Prompt` if you prefer)
+
+   ![Start menu showing Terminal and Command Prompt highlighted](https://github.com/malforge/mdk2/assets/4653628/f6d70f83-3869-4aa6-9cf1-fbe8d68510f1)
+
+   * Type `dotnet --list-sdks` and press `enter`.
+
+   ![image](https://github.com/malforge/mdk2/assets/4653628/e5b5e1a6-ef7f-4a5d-8cba-ee7e062c8dc0)
+
+   If you do not have any .NET 8 versions, you need to go to <https://dotnet.microsoft.com/en-us/download>.
+
 ## Installing MDK
 
 1. Install the DotNet New template package.
