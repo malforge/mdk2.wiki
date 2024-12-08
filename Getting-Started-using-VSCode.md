@@ -6,7 +6,7 @@
 
    * Type `dotnet --list-sdks` and press `enter`.
 
-   ![image](https://github.com/malforge/mdk2/assets/4653628/e5b5e1a6-ef7f-4a5d-8cba-ee7e062c8dc0)
+   ![image](https://github.com/user-attachments/assets/c81cbc52-b297-423c-82a2-3bac7b2f591b)
 
    If you do not have any .NET 8 versions, you need to go to <https://dotnet.microsoft.com/en-us/download>.
 
