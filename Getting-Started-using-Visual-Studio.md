@@ -1,4 +1,8 @@
 ## Prerequisites
+> [!WARNING]
+> If you have the original MDK installed, you should uninstall it. MDK² works quite differently, and keeping the original around might interfere or at the very least
+> can throw unrelated and therefore confusing errors.
+
 1. Make sure your Visual Studio is at least version `17.10`.
    * Open Visual Studio.
    * Open the `Help` menu and select `About Microsoft Visual Studio`.
