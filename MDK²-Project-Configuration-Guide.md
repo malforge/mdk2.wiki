@@ -13,8 +13,8 @@ The MDK project configuration is managed through two `.ini` files, which handle 
 #### `[mdk]`
 This section applies to both `.ini` files. All settings can be defined in either file, with the local file (`.mdk.local.ini`) taking precedence over the project file for overrides.
 
-#### `type=programmableblock`
-- **Description:** Defines the type of project. **This value should not be changed.** The project is a programmable block script, commonly used in Space Engineers.
+#### `type=programmableblock|mod`
+- **Description:** Defines the type of project. **This value should not be changed.** The project is a programmable block script, or it is a mod project. This value should have been set by the project template.
 
 #### `trace=on|off`
 - **Description:** This setting is mainly for debugging by the tool developer. You may be asked to enable this if something goes wrong with the tool, as it helps provide more detailed logs for troubleshooting.
@@ -31,6 +31,9 @@ This section applies to both `.ini` files. All settings can be defined in either
 #### `ignores=[glob patterns]`
 - **Description:** Specifies files and directories to exclude when building the script. The value is a comma-separated list of [glob patterns](https://code.visualstudio.com/docs/editor/glob-patterns). Use this setting to prevent certain files (e.g., build artifacts, debug files) from being included in the output.
     - **Example:** `obj/**/*, MDK/**/*, **/*.debug.cs`
+
+#### `donotclean=[glob patterns]`
+- **Description:** Specifies files and directories to exclude when building a mod (this value is not use when building scripts). The value is a comma-separated list of [glob patterns](https://code.visualstudio.com/docs/editor/glob-patterns). Use this setting to prevent certain files (e.g., mod meta information) from being deleted when MDK is cleaning out the output in preparation for a new build.
 
 ### Local-Specific Settings
 
