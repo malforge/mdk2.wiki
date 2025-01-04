@@ -9,7 +9,7 @@ and press enter (you can also use `Command Prompt` for this instead of terminal 
   `dotnet new update --check-only`  
 and press enter.  
 ![image](https://github.com/user-attachments/assets/b5787d9c-0f26-4c64-bda7-b785fe1489a2)  
-Here we can see that we have 2.0.4 installed of the Script template, but there's a 2.0.5 available. Note that the mod template is called Mal.Mdk2.ModTemplates.
+Here we can see that we have 2.0.4 installed of the Script template, but there's a 2.0.5 available.
 
 - - -
 
@@ -19,5 +19,5 @@ and press enter, which will simply update every template you have to the newest 
 or if you wish to update the template specifically, follow the instructions shown in the 
 screenshot above, in this particular case  
   `dotnet new install Mal.Mdk2.ScriptTemplates::2.0.5`  
-to update the templates to version 2.0.5. Again, replace the template name for Mal.Mdk2.ModTemplates if appropriate.
+to update the templates to version 2.0.5.
 
