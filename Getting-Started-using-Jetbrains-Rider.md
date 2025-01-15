@@ -1,5 +1,5 @@
 ## With terminal
-Make sure you have installed DotNet 8.
+Make sure you have installed DotNet 9.
 * Make sure to close Rider before this step.
 * Open a Terminal window by pressing the Windows/Start button and typing `Terminal` (or `Command Prompt` if you prefer)
 
@@ -9,7 +9,7 @@ Make sure you have installed DotNet 8.
 
 ![image](https://github.com/user-attachments/assets/c81cbc52-b297-423c-82a2-3bac7b2f591b)
 
-If you do not have any .NET 8 versions, you need to go to <https://dotnet.microsoft.com/en-us/download>.
+If you do not have any .NET 9 versions, you need to go to <https://dotnet.microsoft.com/en-us/download>.
 
 Install the DotNet New template package.
 * Make sure to close Visual Studio before this step.
@@ -36,7 +36,7 @@ Install the DotNet New template package.
 > After this, you can try adding the template package again.
 
 > [!NOTE]
-> Some people were not able to run the install command before restarting their computer after installing DotNet 8 or Visual Studio.
+> Some people were not able to run the install command before restarting their computer after installing DotNet 9 or Visual Studio.
 
 Open JetBrain's Rider
 Click the new Solution button.
