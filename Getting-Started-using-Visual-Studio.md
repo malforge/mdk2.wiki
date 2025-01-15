@@ -25,7 +25,7 @@
 
    ![image](https://github.com/user-attachments/assets/029698b1-453a-4ca7-9fb3-6ddf69cecadb)
 
-3. Make sure you have installed DotNet 8.
+3. Make sure you have installed DotNet 9.
    * Make sure to close Visual Studio before this step.
    * Open a Terminal window by pressing the Windows/Start button and typing `Terminal` (or `Command Prompt` if you prefer)
 
@@ -35,7 +35,7 @@
 
    ![image](https://github.com/user-attachments/assets/c81cbc52-b297-423c-82a2-3bac7b2f591b)
 
-   If you do not have any .NET 8 versions, you need to go to <https://dotnet.microsoft.com/en-us/download>.
+   If you do not have any .NET 9 versions, you need to go to <https://dotnet.microsoft.com/en-us/download>.
 
 ## Installing MDK
 
@@ -64,7 +64,7 @@
 > After this, you can try adding the template package again.  
 
 > [!NOTE]
-> Some people were not able to run the install command before restarting their computer after installing DotNet 8 or Visual Studio.
+> Some people were not able to run the install command before restarting their computer after installing DotNet 9 or Visual Studio.
  
 2. Open Visual Studio again. Press "Create a new project". 
    When you search for MDK now, you will find these two projects.
