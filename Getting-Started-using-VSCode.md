@@ -1,4 +1,4 @@
-1. Make sure you have installed DotNet 8.
+1. Make sure you have installed DotNet 9.
    * Make sure to close VSCode before this step.
    * Open a Terminal window by pressing the Windows/Start button and typing `Terminal` (or `Command Prompt` if you prefer)
 
@@ -8,7 +8,7 @@
 
    ![image](https://github.com/user-attachments/assets/c81cbc52-b297-423c-82a2-3bac7b2f591b)
 
-   If you do not have any .NET 8 versions, you need to go to <https://dotnet.microsoft.com/en-us/download>.
+   If you do not have any .NET 9 versions, you need to go to <https://dotnet.microsoft.com/en-us/download>.
 
 2. Install the DotNet New template package.
    * Make sure to close Visual Studio before this step.
@@ -35,7 +35,7 @@
 > After this, you can try adding the template package again.  
 
 > [!NOTE]
-> Some people were not able to run the install command before restarting their computer after installing DotNet 8 or Visual Studio.
+> Some people were not able to run the install command before restarting their computer after installing DotNet 9 or Visual Studio.
 
 3. Create your first script project
    * Open another Terminal window (or continue using the one you opened earlier)
