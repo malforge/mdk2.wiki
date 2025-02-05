@@ -6,7 +6,7 @@ A **mixin project** is a specialized project type that allows you to combine reu
 - **Maintainability:** Centralizing shared code makes it easier to maintain and update in one location.
 
 ### How to Create a Mixin Project
-When creating a new mixin project, select the template called **"Programmable Block Mixin (MDK2)"**. Be careful not to confuse this with the **"Programmable Block Script (MDK2)"** template, which is intended for the main script project.
+When creating a new mixin project, select the template called **"MDK Mixin (MDK2)"**. 
 
 ### How Mixin Projects Work
 During the build process, code from the mixin project is merged into the main script. This gives you access to all the methods and classes defined in the mixin without duplicating the code. Since mixins are designed for reuse, they keep your scripts modular and prevent unnecessary repetition.
