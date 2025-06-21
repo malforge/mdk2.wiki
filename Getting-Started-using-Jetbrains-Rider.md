@@ -32,7 +32,7 @@ Install the DotNet New template package.
 >   
 > ![image](https://github.com/user-attachments/assets/e8df7247-f76d-4222-8af9-634896aa810f)  
 >  
-> If it doesn't, you can add it by typing in `dotnet nuget add source --name "NuGet.org" --source "https://api.nuget.org/v3/index.json"`.
+> If it doesn't, you can add it by typing in `dotnet nuget add source "https://api.nuget.org/v3/index.json" --name "NuGet.org"`.
 > After this, you can try adding the template package again.
 
 > [!NOTE]
