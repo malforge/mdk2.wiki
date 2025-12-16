@@ -9,6 +9,12 @@ The MDK² documentation is hosted on a dedicated documentation site.
 
 ---
 
+## Why external documentation?
+
+The GitHub wiki system doesn't make it easy for the community to contribute. By hosting the documentation in a regular repository, anyone can now fork, edit, and submit pull requests to improve the documentation.
+
+---
+
 ## Contributing
 
 Found an error or want to improve the documentation?
